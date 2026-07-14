@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "appId": "6dd9a335-f82a-4946-9305-4aee51ede09c",
+  "appDisplayName": "test-app",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "c80682f9-16b1-ea26-8498-616a4a0f0b89",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

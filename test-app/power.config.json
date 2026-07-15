@@ -11,5 +11,19 @@
   "localAppUrl": "http://localhost:3000",
   "logoPath": "Default",
   "connectionReferences": {},
-  "databaseReferences": {}
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "useraccount": {
+          "entitySetName": "crf11_useraccounts",
+          "logicalName": "crf11_useraccount"
+        },
+        "textbook": {
+          "entitySetName": "crf11_textbooks",
+          "logicalName": "crf11_textbook"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
 }
